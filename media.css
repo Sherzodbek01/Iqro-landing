@@ -1,0 +1,102 @@
+  /* RESPONSIVE MEDIA QUERIES */
+  
+  /* Tablet */
+  @media (max-width: 991px) {
+    .main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .right, .left {
+      width: 100%;
+    }
+  }
+
+
+  @media (max-width: 768px) {
+    .main {
+      display: flex;
+      flex-direction: column; /* Yonma-yon emas, ustma-ust bo‘lsin */
+      align-items:center;
+    }
+
+    .header{
+      display: flex;
+      justify-content: center;
+      gap: 7px;
+      align-items: center;
+      width: 100%;
+      /* padding: 10px; */
+    }
+
+    .top-logo{
+      /* max-width: 120px; */
+      height: auto;
+    }
+  
+    .right {
+      order: 2; /* Birinchi chiqadi */
+      width: 100%;
+    }
+    
+    .left {
+      /* line-height: 25px; */
+      padding-top: 10px;
+      order: 3; /* Keyin matn va formalar chiqadi */
+    }
+  
+    .right img {
+      height: auto; /* Kichik ekranda balandlik avtomatik bo‘lsin */
+      /* order: 3; */
+      width: 100%;
+      text-align: center;
+    }
+  }  
+
+      /* Inputlar va tugma markazga */
+    .int {
+        width: 90%;
+        margin: 5px auto;
+        display: block;
+    }
+
+    .btn {
+        width: 90%;
+        margin: 10px auto;
+        display: block;
+    }
+  
+  /* Mobile */
+  @media (max-width: 600px) {
+    .top-title,
+    .top-title1 {
+      font-size: 20px;
+    }
+    .h1 {
+      font-size: 24px;
+    }
+    .top-text {
+      font-size: 14px;
+    }
+    .btn {
+      font-size: 16px;
+    }
+
+    .language{
+      width: 90px;
+      height: 30px;
+      display: flex;
+      justify-content: center;
+      align-items:center;
+      gap: 2px;
+    }
+
+    .lang .l_img{
+      width: 20px;
+      height: 15px;
+    }
+
+    .lang .l_text{
+      font-size: 12px;
+    }
+  }
